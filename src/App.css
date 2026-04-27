@@ -1,0 +1,105 @@
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+  text-align: left;
+}
+
+.panel {
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  padding: 16px;
+  background: #ffffff;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.between {
+  justify-content: space-between;
+}
+
+.list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.item {
+  border: 1px solid #ececec;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+.empty {
+  color: #666;
+}
+
+.error {
+  color: #b00020;
+}
+
+input,
+select,
+button {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #bdbdbd;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: #f3f3f3;
+}
+
+.mic {
+  min-width: 56px;
+}
+
+.active-mic {
+  background: #ffd6d6;
+  border-color: #ff8080;
+}
+
+.active-input {
+  border-color: #2f80ed;
+  box-shadow: 0 0 0 2px rgba(47, 128, 237, 0.15);
+}
+
+.link {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: #333;
+  text-decoration: underline;
+}
+
+.active {
+  font-weight: 700;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 10px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #dcdcdc;
+  padding: 8px;
+  text-align: left;
+}
